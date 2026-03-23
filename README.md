@@ -1,12 +1,11 @@
 <h1 align="center">Hey, I'm Anup Karanjkar</h1>
 
 <p align="center">
-  <strong>Senior UI/UX Designer & Developer &middot; 12+ years &middot; Solo Founder</strong>
+  <strong>Senior UI/UX Designer & Developer &middot; 12+ years &middot; Open Source Builder</strong>
 </p>
 
 <p align="center">
   <a href="https://anupkaranjkar.com"><img src="https://img.shields.io/badge/Portfolio-anupkaranjkar.com-1c1917?style=flat-square&logo=safari&logoColor=white" alt="Website"></a>
-  <a href="https://absomind.com"><img src="https://img.shields.io/badge/Company-Absomind_Technologies-6366f1?style=flat-square" alt="Absomind"></a>
 </p>
 
 ---
