@@ -54,5 +54,5 @@ I believe the best software is invisible — it just works. Whether that's a UI 
 ---
 
 <p align="center">
-  <sub>Open to collaborations on developer tools and AI-powered workflows.</sub>
+  <sub>Open to collaborations on developer tools and AI-powered workflows</sub>
 </p>
